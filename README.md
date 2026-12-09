@@ -2,6 +2,8 @@
 
 I build Python software prototypes and explore local AI, Windows systems and networking. I am particularly interested in AI-native software development, practical LLM evaluation, developer tools and permission-aware agentic workflows.
 
+**[Visit my live portfolio](https://udokablake-prog.github.io/udoka-ai-engineering-portfolio/)** · [Portfolio source repository](https://github.com/udokablake-prog/udoka-ai-engineering-portfolio)
+
 ### Current focus
 - Python application development, debugging and test-led refinement
 - Local model experimentation with Ollama
@@ -19,7 +21,6 @@ I build Python software prototypes and explore local AI, Windows systems and net
 Python · Ollama · local LLMs · OpenCode · PowerShell · Tkinter · WireGuard · Windows networking · software testing · agentic workflows
 
 **Base:** Port Harcourt, Nigeria  
-**Portfolio:** [Software & AI Engineering Portfolio](https://github.com/udokablake-prog/udoka-ai-engineering-portfolio)  
 **X:** [@udokaugwu111](https://x.com/udokaugwu111)
 
 > These are personal prototypes and development experiments. Project pages distinguish implemented work from planned features and known limitations.
